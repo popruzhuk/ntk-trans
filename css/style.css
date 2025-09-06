@@ -1,0 +1,1821 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#ast-scroll-top .ast-icon.icon-arrow svg {
+    width: 1.6em !important;
+}
+
+.entry-content p {
+    margin-bottom: 0;
+}
+
+.ast-page-builder-template .entry-content[ast-blocks-layout]>*>* {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.ast-single-post .entry-content a {
+    text-decoration: none;
+}
+
+#ast-scroll-top {
+    background: #2D2386;
+    border: 1px solid #FFFFFF;
+    border-radius: 30px;
+    padding: 20px 20px 18px 20px;
+}
+
+.ast-icon.icon-arrow svg {
+    bottom: 16px;
+    right: 11px;
+}
+
+
+img {
+    max-width: none
+}
+
+;
+
+.entry-content a {
+    text-decoration: none !important;
+}
+
+body {
+    background-color: #FFFFFF;
+}
+
+header {
+    position: sticky;
+    background-color: #fff;
+    z-index: 100;
+    border-bottom: 1px solid #2D2386;
+    top: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.header2 {
+    display: none;
+}
+
+.burgerMenu {
+    display: none;
+}
+
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 50%;
+}
+
+.languages a,
+#languagesMob a {
+    font-family: Raleway;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #000000 !important;
+}
+
+.header-inner a {
+    font-family: Raleway;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-decoration: none;
+    color: #000000;
+}
+
+.header-inner a:hover {
+    color: #2D2386;
+    font-weight: 600;
+}
+
+.ntk-transMain {
+    display: flex;
+    justify-content: center;
+    background-image: url("https://ntk-trans.com/wp-content/uploads/2024/04/Rectangle-70@1x.webp");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ntk-transMain-inner {
+    height: 100%;
+    width: 1485px;
+}
+
+.ntk-textH1 {
+    margin-top: 200px;
+    text-align: center;
+}
+
+.ntk-textH1 h1 {
+    color: #FFFFFF;
+    font-family: Sahitya;
+    font-size: clamp(3.5625rem, 1.956rem + 5.1408vw, 8.125rem);
+    font-weight: 800;
+    line-height: 173.75px;
+    letter-spacing: 0.05em;
+}
+
+.ntk-textH1 h3 {
+    color: #ffffff;
+    font-family: Sahitya;
+    font-size: clamp(1.25rem, 0.9199rem + 1.0563vw, 2.1875rem);
+    font-weight: 700;
+    line-height: 36px;
+}
+
+.ntk-list {
+    margin-top: 250px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    vertical-align: bottom;
+}
+
+.ntk-list a {
+    cursor: default;
+    color: #ffffff;
+    font-family: Sahitya;
+    font-size: clamp(0.905rem, 0.6075rem + 0.9521vw, 1.75rem);
+    font-weight: 700;
+    line-height: 36px;
+    text-decoration: none;
+    position: relative;
+}
+
+.ntk-list a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0.1em;
+    background-color: #ffffff;
+    opacity: 0;
+    transition: opacity 300ms, transform 300ms;
+}
+
+.ntk-list a::after {
+    transform: translate3d(-50%, 0, 0);
+}
+
+.ntk-list a:hover::after,
+.ntk-list a:focus::after {
+    opacity: 1;
+    transform: translate3d(0%, 0, 0);
+}
+
+.moreAbout {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+}
+
+.moreAbout-inner {
+    width: 1212px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.leaveRequest {
+    text-decoration: none;
+    padding: 12.5px 185px;
+    border: 2px solid #000000;
+    font-family: Sahitya;
+    font-size: clamp(0.9375rem, 0.8275rem + 0.3521vw, 1.25rem);
+    font-weight: 700;
+    line-height: 36px;
+    color: #000000;
+    transition: transform 0.3s ease;
+}
+
+.leaveRequest:hover {
+    color: white;
+    background-color: black;
+}
+
+.leaveRequest:active {
+    background-color: #282828;
+    border: 2px solid #282828;
+    transform: scale(0.95);
+}
+
+.moreAboutTwoCol {
+    display: flex;
+    margin-top: 250px;
+    margin-bottom: 230px;
+}
+
+.firstColumn {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+}
+
+.moveTrain {
+    position: relative;
+    display: none;
+    align-items: flex-end;
+}
+
+.moveTrain p {
+    text-decoration: underline;
+    font-family: Sahitya;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #2D2386;
+    padding-right: 14px;
+    animation: textFadeIn 1.8s ease forwards;
+}
+
+.moveTrainImg {
+    position: absolute;
+    bottom: 13%;
+    left: 0;
+    animation: hello-goodbye 1.8s forwards;
+}
+
+.moveTrainImg-ua {
+    position: absolute;
+    bottom: 13%;
+    left: -8%;
+    animation: hello-goodbye 1.8s forwards;
+}
+
+@keyframes hello-goodbye {
+    0% {
+        opacity: 0;
+        transform: translateX(0);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(175px);
+    }
+}
+
+@keyframes textFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-140px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.firstColumn h3 {
+    font-family: Raleway;
+    font-size: clamp(1.875rem, 1.6549rem + 0.7042vw, 2.5rem);
+    font-weight: 300;
+    line-height: 50px;
+}
+
+.secondColumn {
+    width: 50%;
+}
+
+.secondColumn span {
+    font-weight: 700;
+}
+
+.secondColumn p {
+    font-family: Raleway;
+    font-size: clamp(1rem, 0.868rem + 0.4225vw, 1.375rem);
+    font-weight: 400;
+    line-height: 36px;
+    padding-bottom: 22px;
+}
+
+.tickets {
+    background: linear-gradient(102.99deg, #2D2386 0%, #3E368C 100%);
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.ticketsBg {
+    position: absolute;
+    top: 250px;
+    left: -70px;
+}
+
+.tickets-inner {
+    width: 1212px;
+    display: flex;
+    align-items: center;
+}
+
+.firstTicket {
+    padding-right: 185px;
+}
+
+.secondTicket {
+    padding: 168px 0px;
+    width: 40%;
+}
+
+.firstTicket span {
+    font-family: Sahitya;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+}
+
+.firstTicket p {
+    color: #ffffff;
+    font-family: Raleway;
+    font-size: clamp(1rem, 0.5819rem + 1.338vw, 2.1875rem);
+    font-weight: 300;
+    line-height: 43.75px;
+}
+
+.firstTicketSpan {
+    padding-bottom: 19px;
+    padding-right: 50px;
+}
+
+.twoStickersHun {
+    display: flex;
+    width: 100%;
+}
+
+.threeStickers {
+    position: relative;
+    padding-top: 250px;
+    display: flex;
+    justify-content: center;
+    z-index: 1;
+    padding-bottom: 179px;
+}
+
+
+.threeStickers-inner {
+    background-color: #ffffff;
+    z-index: 10;
+    width: 1212px;
+    display: flex;
+    flex-direction: column;
+}
+
+.threeBG {
+    position: relative;
+    background-image: url("https://ntk-trans.com/wp-content/uploads/2024/04/image-64@1x.webp"), url("https://ntk-trans.com/wp-content/uploads/2024/04/image-63@1x.webp");
+    background-repeat: no-repeat;
+    background-position: 100% 0%, 0% 175%;
+    z-index: 1;
+}
+
+.firstSticker {
+    margin-right: 20px;
+}
+
+.firstSticker,
+.secondSticker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px 0px #0000001A,
+        -2px 18px 18px 0px #00000017,
+        -4px 40px 24px 0px #0000000D,
+        -7px 71px 29px 0px #00000003,
+        -11px 111px 31px 0px #00000000;
+    text-align: center;
+}
+
+.thirdSticker {
+    background: #ffff;
+    margin: 19px 0 0 0;
+    position: relative;
+    width: 100%;
+    padding-bottom: 32px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px 0px #0000001A,
+        -2px 18px 18px 0px #00000017,
+        -4px 40px 24px 0px #0000000D,
+        -7px 71px 29px 0px #00000003,
+        -11px 111px 31px 0px #00000000;
+}
+
+.stickerNum,
+.stickerNum3 {
+    padding-top: 50px;
+    font-family: Roboto;
+    font-size: clamp(1.875rem, 1.3468rem + 1.6901vw, 3.375rem);
+    font-weight: 900;
+    line-height: 67.5px;
+    color: #2D2386;
+}
+
+.stickerNum3 {
+    display: flex;
+    justify-content: center;
+}
+
+.stickerSpan,
+.stickerSpan3 {
+    padding: 25px 77px;
+    font-family: Raleway;
+    font-size: clamp(1.1875rem, 1.0555rem + 0.4225vw, 1.5625rem);
+    font-weight: 800;
+    line-height: 36px;
+    color: #2D2386;
+}
+
+.stickerSpan3 {
+    padding: 25px 50px;
+    width: 48%;
+}
+
+.stickerTxt2 {
+    padding-top: 45px !important;
+}
+
+.stickerTxt,
+.stickerTxt2,
+.stickerTxt3 {
+    padding: 0px 50px;
+    font-family: Raleway;
+    font-size: clamp(1rem, 0.868rem + 0.4225vw, 1.375rem);
+    font-weight: 300;
+    line-height: 27px;
+}
+
+.stickerTxt2.mob {
+    padding-top: 0 !important;
+}
+
+.stickerTxt3 {
+    padding-bottom: 18px;
+}
+
+.circleMain {
+    margin: 37px 0 21px 0;
+    display: flex;
+}
+
+.circleMain2 {
+    margin-top: 82px;
+    display: flex;
+}
+
+.circle,
+.circleMiddle {
+    display: flex;
+}
+
+.circleMiddle {
+    margin: 0px 73px;
+}
+
+.trainLine {
+    position: absolute;
+    right: 0px;
+    top: 0;
+}
+
+.trainWhite {
+    position: absolute;
+    right: 43px;
+    top: 63px;
+}
+
+.tradeIn {
+    background: linear-gradient(102.99deg, #2D2386 0%, #3E368C 100%);
+    display: flex;
+    justify-content: center;
+}
+
+.tradeIn-inner {
+    width: 1212px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tradeZag {
+    width: 100%;
+}
+
+.anchor {
+    width: 19%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 20px;
+}
+
+.hiddenAnchor,
+.hiddenAnchorThird {
+    display: none;
+}
+
+.firstTrade,
+.secondTrade,
+.thirdTrade {
+    margin-bottom: 84px;
+    position: relative;
+    display: flex;
+    margin-top: 164px;
+    padding-bottom: 84px;
+    border-bottom: solid rgba(111, 110, 110, 0.5);
+    ;
+}
+
+.secondTrade {
+    margin: 0 0 30px 0;
+}
+
+.thirdTrade {
+    padding-bottom: 30px;
+    margin: 0 0 150px 0;
+}
+
+.tradeP,
+.tradeP2,
+.tradeP2Mob {
+    background-color: #ffffff;
+    width: 39%;
+}
+
+.tradeP2Torg,
+.tradeP2Ua {
+    background-color: #ffff;
+    width: fit-content !important;
+    padding-right: 10px;
+}
+
+.tradeP2 {
+    width: 41%;
+}
+
+.tradeP p,
+.tradeP2 p,
+.tradeP2Torg p,
+.tradeP2Mob p,
+.tradeP2Ua p {
+    font-family: Raleway;
+    font-size: clamp(1.1875rem, 1.0555rem + 0.4225vw, 1.5625rem);
+    font-weight: 700;
+    line-height: 36px;
+    padding-left: 8.53px;
+}
+
+.tradeText {
+    padding-top: 30px;
+    font-family: Raleway;
+    font-size: clamp(1rem, 0.8239rem + 0.5634vw, 1.5rem);
+    font-weight: 300;
+    line-height: 27px;
+    color: #ffffff;
+}
+
+.tradeText span {
+    font-weight: 500;
+}
+
+.paroplav,
+.potyah {
+    position: absolute;
+    bottom: 0;
+    animation: go-left-right 9s infinite linear;
+}
+
+.potyah {
+    right: 0;
+    transform: scaleX(-1);
+    animation: go-right-left 7s infinite linear;
+}
+
+@keyframes go-left-right {
+    0% {
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    from {
+        left: 0px;
+    }
+
+    to {
+        left: calc(100% - 50px);
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes go-right-left {
+    0% {
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    from {
+        right: 0px;
+    }
+
+    to {
+        right: calc(100% - 50px);
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+.zernoBg {
+    background-image: url("https://ntk-trans.com/wp-content/uploads/2024/04/image-53@1x.webp");
+    background-repeat: no-repeat;
+    background-position: 100% 45%;
+}
+
+.pshen {
+    background-image: url("https://ntk-trans.com/wp-content/uploads/2024/04/image-54@1x.webp");
+    background-repeat: no-repeat;
+    background-position: 0% 92%;
+}
+
+
+.transportingFreight {
+    padding: 170px 0 211px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.transportingFreight-inner {
+    background-image: url("https://ntk-trans.com/wp-content/uploads/2024/04/Rectangle-73.png");
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    width: 70%;
+    border-radius: 45px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0px 4px 10px 0px #0000001A,
+        -2px 18px 18px 0px #00000017,
+        -4px 40px 24px 0px #0000000D,
+        -7px 71px 29px 0px #00000003,
+        -11px 111px 31px 0px #00000000;
+}
+
+.firstTransporting {
+    padding-top: 150px;
+    padding-left: 60px;
+}
+
+.transportingFreight-inner span {
+    padding-bottom: 13px;
+    font-family: Sahitya;
+    font-size: clamp(1.1875rem, 0.9894rem + 0.6338vw, 1.75rem);
+    font-weight: 700;
+    line-height: 36px;
+    color: #2D2386;
+}
+
+.transportingFreight-inner h3 {
+    padding-bottom: 47px;
+    margin-bottom: 0;
+    font-family: Raleway;
+    font-size: clamp(1.875rem, 1.6549rem + 0.7042vw, 2.5rem);
+    font-weight: 300;
+    line-height: 50px;
+}
+
+.transportingFreight-inner p {
+    width: 75%;
+    font-family: Raleway;
+    font-size: clamp(1rem, 0.868rem + 0.4225vw, 1.375rem);
+    font-weight: 400;
+    line-height: 36px;
+}
+
+.secondTransporting {
+    padding: 27px 27px 27px 0px;
+}
+
+.ourPartners {
+    margin-bottom: 250px;
+    display: flex;
+    justify-content: center;
+}
+
+.ourPartners-inner {
+    display: flex;
+    justify-content: center;
+    width: 1212px;
+    flex-direction: column;
+}
+
+.ourPartners-inner span {
+    padding-bottom: 13px;
+    font-family: Sahitya;
+    font-size: clamp(1.1875rem, 0.9894rem + 0.6338vw, 1.75rem);
+    font-weight: 700;
+    line-height: 36px;
+    color: #2D2386;
+}
+
+.ourPartners-inner h3 {
+    padding-bottom: 77px;
+    font-family: Raleway;
+    font-size: clamp(1.875rem, 1.6549rem + 0.7042vw, 2.5rem);
+    font-weight: 300;
+    line-height: 50px;
+}
+
+.parentGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 0fr);
+    grid-template-rows: repeat(5, 0fr);
+    justify-content: center;
+    grid-gap: 0px;
+}
+
+.parentGrid div {
+    transition: transform 0.3s ease-in-out;
+    height: 126px;
+    background: #ffffff;
+}
+
+.partner7 {
+    display: flex;
+    align-items: center;
+}
+
+.parentGrid div:hover {
+    transform: scale(1.1);
+}
+
+.questionsForm {
+    background-image: url('https://ntk-trans.com/wp-content/uploads/2024/04/unsplash_xguB6_aHXG4@1x.webp');
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.questionsForm-inner {
+    display: flex;
+    width: 1212px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.formText {
+    width: 40%;
+}
+
+.formText h3 {
+    font-family: Sahitya;
+    font-size: clamp(1.1875rem, 0.9894rem + 0.6338vw, 1.75rem);
+    font-weight: 700;
+    line-height: 36px;
+    color: #ffffff;
+}
+
+.formText h2 {
+    font-family: Raleway;
+    font-size: clamp(1.875rem, 1.6549rem + 0.7042vw, 2.5rem);
+    font-weight: 300;
+    line-height: 50px;
+    color: #ffffff;
+}
+
+.formForm {
+    width: 50%;
+    margin-left: 122px;
+    border-radius: 30px;
+    background: #ffff;
+    padding: 40px 70px 28px 53px;
+}
+
+.formTxt,
+.formRequest {
+    font-family: Sahitya;
+    font-size: clamp(0.9375rem, 0.8935rem + 0.1408vw, 1.0625rem);
+    font-weight: 700;
+    line-height: 36px;
+    color: gray;
+}
+
+.submitForm {
+    background-color: #2D2386 !important;
+    color: white;
+    padding: 10px 0;
+    width: 100%;
+    border-radius: 15px !important;
+}
+
+.submitForm:hover {
+    background-color: #4B41A4 !important;
+}
+
+.submitForm:active {
+    background-color: #0F0568;
+    transform: scale(0.9);
+}
+
+input[type="text"],
+input[type="tel"],
+input[type='email'] {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid lightgray;
+    border-radius: 0px;
+    box-shadow: none;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type='email']:focus {
+    color: #2D2386;
+    border-color: #2D2386 !important;
+    border-style: none !important;
+    border-top-style: none;
+    border-right-style: none;
+    border-left-style: none;
+    border-bottom-style: solid !important;
+}
+
+textarea {
+    border-radius: 15px;
+}
+
+.wpcf7 textarea {
+    resize: none;
+    width: 100%;
+    height: 169px;
+}
+
+footer {
+    background: #2D2386;
+    padding-bottom: 28%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.site-footer {
+    display: none;
+}
+
+.footerBlock {
+    position: absolute;
+    bottom: 143px;
+    width: 68%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0px 4px 10px 0px #0000001A,
+        -2px 18px 18px 0px #00000017,
+        -4px 40px 24px 0px #0000000D,
+        -7px 71px 29px 0px #00000003,
+        -11px 111px 31px 0px #00000000;
+}
+
+.footerBlock h3 {
+    padding-top: 86px;
+    font-family: Sahitya;
+    font-size: clamp(1.1875rem, 0.9894rem + 0.6338vw, 1.75rem);
+    font-weight: 700;
+    line-height: 36px;
+    color: #2D2386;
+}
+
+.footerBlock h2 {
+    color: #000000;
+    font-family: Raleway;
+    font-size: clamp(1.875rem, 1.6549rem + 0.7042vw, 2.5rem);
+    font-weight: 300;
+    line-height: 50px;
+}
+
+.footerText {
+    display: flex;
+    justify-content: space-between;
+    padding: 104px 130px 78px 189px;
+}
+
+.hiddenFoot {
+    display: none;
+}
+
+.foot1,
+.foot11 {
+    padding-right: 123px;
+}
+
+.foot2 {
+    width: 60%;
+}
+
+.fotNav {
+    margin-bottom: 27px;
+    font-family: Sahitya;
+    font-size: clamp(1.1875rem, 1.0995rem + 0.2817vw, 1.4375rem);
+    font-weight: 700;
+    line-height: 36px;
+}
+
+.foot1 a,
+.foot2 p,
+.foot11 a {
+    text-decoration: none;
+    color: #000000;
+    font-family: Roboto;
+    font-size: clamp(1rem, 0.868rem + 0.4225vw, 1.375rem);
+    font-weight: 300;
+    line-height: 36px;
+}
+
+.foot1 p,
+.foot11 p {
+    padding-bottom: 15px;
+}
+
+.tel1 {
+    padding-bottom: 0px !important;
+}
+
+.privacyPol {
+    position: absolute;
+    bottom: 0;
+    padding-bottom: 42px;
+}
+
+.privacyPol a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Roboto;
+    font-size: clamp(1rem, 0.956rem + 0.1408vw, 1.125rem);
+    font-weight: 500;
+    line-height: 27px;
+
+}
+
+.privacy {
+    padding-right: 77px;
+}
+
+@media (max-width: 1600px) {
+
+
+    .ntk-transMain {
+        background-size: cover;
+        height: auto;
+        background-position: 67%;
+    }
+
+    .transportingFreight-inner {
+        flex-direction: column-reverse;
+        background-position-y: -10%;
+        background-image: url("https://ntk-trans.com/wp-content/uploads/2024/04/Rectangle-74@2x-1.webp");
+    }
+
+    .firstTransporting {
+        padding: 41px 25px 46px 25px;
+    }
+
+    .transportingFreight-inner {
+        width: 50%;
+    }
+
+    .transportingFreight-inner h3 {
+        padding-bottom: 22px;
+        margin-bottom: 0;
+    }
+
+    .transportingFreight-inner p {
+        width: 100%;
+    }
+
+    .secondTransporting {
+        padding: 17px 19px 0 19px
+    }
+
+    .secondTransporting img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 1280px) {
+    .secondTicket img {
+        max-width: 100%;
+    }
+
+    .ntk-transMain,
+    .moreAbout,
+    .tickets,
+    .tradeIn,
+    .ourPartners,
+    .questionsForm {
+        padding: 0px 25px;
+    }
+
+    .threeStickers {
+        padding: 68px 20px 100px 20px;
+    }
+
+    .parentGrid {
+        grid-template-columns: repeat(3, 0fr);
+    }
+
+    .transportingFreight-inner {
+        background-position-y: -20%;
+        width: 90%;
+    }
+
+    .secondTicket {
+        display: flex;
+        justify-content: center;
+    }
+
+    .tickets-inner {
+        flex-direction: column-reverse;
+    }
+
+    .firstTicket {
+        width: 90%;
+        padding-right: 0;
+        padding-bottom: 92px;
+        text-align: center;
+    }
+
+    .firstTicketSpan {
+        padding-right: 0;
+    }
+
+    .secondTicket {
+        padding: 93px 0 73px 0;
+        width: 100%;
+    }
+
+
+    .threeStickers-inner {
+        align-items: center;
+        background-color: unset;
+    }
+
+    .twoStickersHun {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .circleMain2 {
+        margin-bottom: 21px;
+    }
+
+    .firstSticker,
+    .secondSticker {
+        background: #ffff;
+        margin-right: 0;
+        margin-bottom: 67px;
+        width: 70%;
+    }
+
+    .firstTrade {
+        margin-top: 57px;
+    }
+
+    .trainLine {
+        display: none;
+    }
+
+    .thirdSticker {
+        text-align: center;
+        width: 70%;
+    }
+
+    .stickerSpan3 {
+        width: 100%;
+    }
+
+    .foot1 {
+        display: none;
+    }
+
+    .footerBlock h3 {
+        padding-top: 22px;
+    }
+
+    .footerText {
+        text-align: center;
+        flex-direction: column;
+        padding: 38px 45px 46px 45px
+    }
+
+    .foot11 {
+        padding-right: 0;
+    }
+
+    .hiddenFoot {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Roboto;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 36px;
+        color: black;
+    }
+
+    .hiddenFoot a {
+        color: black;
+    }
+
+    .hidP {
+        padding: 40px;
+    }
+
+    .foot2 {
+        width: 100%;
+    }
+}
+
+@media (max-width: 900px) {
+
+    header {
+        display: none;
+    }
+
+    .header2 {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        transition: opacity 2s ease;
+        position: fixed !important;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+        background-color: #FFFFFF;
+    }
+
+    .headerImg {
+        width: 94%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .burgerMenu {
+        transition: all 0.3s ease 0s;
+        opacity: 0;
+        font-family: Inter;
+        font-size: 30px;
+        font-weight: 200;
+        line-height: 36.31px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+        width: 100%;
+    }
+
+    .ntk-transMain {
+        padding-top: 66px;
+    }
+
+    .burgerMenu.visible {
+        transition: opacity 2s ease;
+        opacity: 1;
+        /* Показати меню при активності */
+    }
+
+    .burgerMenu ul li {
+        padding-bottom: 50px;
+        list-style-type: none;
+        color: #2D2386;
+    }
+
+    .numeros {
+        display: flex;
+        justify-content: space-between;
+        color: #ffff;
+        background-color: #2D2386;
+        font-family: Roboto;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 27px;
+        padding: 8px 25px;
+    }
+
+    .num1 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .num1 a {
+        color: #ffff;
+        text-decoration: none;
+    }
+
+    .headerList {
+        padding-top: 125px;
+    }
+
+    .headerList a {
+        text-decoration: none;
+    }
+
+    .ntk-list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .ntk-list a {
+        padding: 0px 5px;
+    }
+
+    .ntk-list img {
+        width: 15px;
+    }
+
+    .ntk-textH1 h1 {
+        line-height: 71.25px;
+    }
+
+    .parentGrid {
+        grid-template-columns: repeat(2, 0fr);
+    }
+
+    .formText,
+    .formForm {
+        width: 100%
+    }
+
+    .formForm {
+        margin-left: 0;
+    }
+
+    .questionsForm {
+        height: unset;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .questionsForm-inner {
+        padding: 77px 16px;
+        flex-direction: column;
+    }
+
+    .firstTrade,
+    .secondTrade,
+    .thirdTrade {
+        margin-bottom: 0;
+    }
+
+    .tradeP,
+    .tradeP2,
+    .tradeP2Mob {
+        width: fit-content;
+    }
+
+    .tradeP p,
+    .tradeP2 p {
+        padding-right: 8.53px;
+    }
+
+    .anchor {
+        display: none;
+    }
+
+    .hiddenAnchor,
+    .hiddenAnchorThird {
+        display: flex;
+        justify-content: flex-end;
+        font-family: Sahitya;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 36px;
+        margin: 11px 0px 113px 0px;
+    }
+
+    .hiddenAnchorThird {
+        margin-bottom: 44px;
+    }
+
+    .hiddenAnchor a,
+    .hiddenAnchorThird a {
+        padding-right: 11px;
+        color: white;
+    }
+
+    .threeBG {
+        background-image: url('https://ntk-trans.com/wp-content/uploads/2024/04/image-64.svg'), url('https://ntk-trans.com/wp-content/uploads/2024/04/image-65-1.svg');
+        background-position: 100% 0%, 0% 115%;
+    }
+
+    .zernoBg {
+        background-image: url('https://ntk-trans.com/wp-content/uploads/2024/04/image-65-2.svg');
+        background-position: inherit;
+    }
+
+    .pshen {
+        background-image: url('https://ntk-trans.com/wp-content/uploads/2024/04/image-54.svg');
+        background-position: 100% 45%;
+    }
+
+    .transportingFreight {
+        padding-bottom: 100px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .ntk-transMain {
+        background-image: url('https://ntk-trans.com/wp-content/uploads/2024/04/Rectangle-180@1x.webp');
+    }
+
+    .ntk-list {
+        display: none;
+    }
+
+    .ntk-list.hidden {
+        display: flex !important;
+    }
+
+    .ntk-list.hidden>div {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .ntk-list.hidden>div:nth-child(1) {
+        padding-bottom: 14px;
+    }
+
+    .hid2 {
+        display: none;
+    }
+
+    .ntk-textH1 {
+        text-align: left;
+    }
+
+    .firstTicket {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .firstTicket span {
+        font-family: Sahitya;
+        font-size: 19px;
+        font-weight: 700;
+        line-height: 23.75px;
+        text-align: center;
+    }
+
+    .firstTicketSpan {
+        width: 80% !important;
+    }
+
+    .firstTicket p {
+        font-family: Raleway;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 20px;
+        text-align: center;
+        width: 90%;
+    }
+
+    .stickerTxt2 {
+        padding-top: 0 !important;
+    }
+
+    .transportingFreight-inner {
+        background-position-y: -35%;
+    }
+
+    .ntk-list a {
+        font-family: Sahitya;
+        font-size: 14.5px;
+        font-weight: 700;
+        line-height: 18.62px;
+        padding: 0;
+    }
+
+    .imgHidden {
+        display: flex !important;
+    }
+
+    .firstColumn {
+        width: 100%;
+    }
+
+    .leaveRequest {
+        padding: 10px 0px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .moreAboutTwoCol {
+        flex-direction: column;
+        margin: 116px 0px;
+    }
+
+    .secondColumn {
+        width: 95%;
+    }
+
+    .secondTicket {
+        width: 60%;
+        padding-bottom: 43px;
+    }
+
+    .firstSticker,
+    .secondSticker,
+    .thirdSticker {
+        width: 100%;
+        background: #ffff;
+    }
+
+    .thirdSticker {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .circleMain,
+    .circleMain2,
+    .circleMain3 {
+        margin: 0;
+        padding: 32px 0 20px 0;
+    }
+
+    .thirdSticker {
+        padding-bottom: 0;
+    }
+
+    .stickerNum,
+    .stickerNum3 {
+        padding-top: 28px;
+    }
+
+    .circleMain3 {
+        display: flex !important;
+    }
+
+    .transportingFreight-inner {
+        background-color: #ffff;
+    }
+
+    .ourPartners-inner h3 {
+        padding-bottom: 0;
+        margin-bottom: 43px;
+    }
+
+    .ourPartners {
+        margin-bottom: 67px;
+    }
+
+    .parentGrid img {
+        height: auto;
+        width: 180px;
+    }
+
+    .parentGrid>div {
+        height: 100%;
+    }
+
+    .formText {
+        width: 100%;
+    }
+
+    .formForm {
+        width: 100%;
+    }
+
+    .footerBlock {
+        width: 90%;
+    }
+
+    .stickerSpan {
+        padding: 25px;
+    }
+
+    .footerBlock h3 {
+        margin-bottom: 0;
+    }
+
+    .ntk-textH1 h1 {
+        font-family: Raleway;
+        font-size: 57px;
+        font-weight: 800;
+        line-height: 71.25px;
+        letter-spacing: 0.05em;
+    }
+
+    .ntk-textH1 h3 {
+        font-family: Sahitya;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 25px;
+    }
+
+    .ntk-list a {
+        font-family: Sahitya;
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 18.62px;
+    }
+
+    .leaveRequest a {
+        font-family: Sahitya;
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 22.92px;
+    }
+
+    .secondColumn p {
+        font-family: Raleway;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 20px;
+        text-align: left;
+    }
+
+    .stickerSpan,
+    .stickerSpan3 {
+        font-family: Raleway;
+        font-size: 19px;
+        font-weight: 800;
+        line-height: 20.5px;
+        text-align: center;
+    }
+
+    .stickerTxt,
+    .stickerTxt2,
+    .stickerTxt3 {
+        font-family: Raleway;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 20px;
+        text-align: center;
+    }
+
+    .titleText {
+        font-family: Raleway;
+        font-size: 19px;
+        font-weight: 700;
+        line-height: 36px;
+    }
+
+    .tradeText {
+        font-family: Raleway;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 20px;
+        text-align: left;
+    }
+
+    .tradeP2Torg {
+        display: none;
+    }
+
+    .tradeP2Mob {
+        padding-right: 8.53px;
+        display: flex !important;
+        flex-direction: column;
+    }
+
+    .tradeP2Mob p {
+        line-height: 30px;
+    }
+
+    .transportingFreight-inner span {
+        font-family: Sahitya;
+        font-size: 19px;
+        font-weight: 700;
+        line-height: 23.75px;
+        text-align: left;
+    }
+
+    .transportingFreight-inner h3 {
+        font-family: Raleway;
+        font-size: 30px;
+        font-weight: 300;
+        line-height: 37.5px;
+        text-align: left;
+    }
+
+    .ourPartners-inner span {
+        font-family: Sahitya;
+        font-size: 19px;
+        font-weight: 700;
+        line-height: 23.75px;
+        text-align: left;
+    }
+
+    .ourPartners-inner h3 {
+        font-family: Raleway;
+        font-size: 30px;
+        font-weight: 300;
+        line-height: 37.5px;
+        text-align: left;
+    }
+
+    .formText h3 {
+        font-family: Sahitya;
+        font-size: 19px;
+        font-weight: 700;
+        line-height: 23.75px;
+        text-align: left;
+    }
+
+    .formText h2 {
+        font-family: Raleway;
+        font-size: 30px;
+        font-weight: 300;
+        line-height: 37.5px;
+        text-align: left;
+    }
+
+    .wpcf7 form>p {
+        margin-bottom: 0;
+    }
+
+    .foot2 p {
+        font-family: Raleway;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 20px;
+        text-align: center;
+    }
+
+    .ntk-transMain {
+        background-attachment: local;
+    }
+
+    .firstTrade,
+    .secondTrade,
+    .thirdTrade {
+        border-bottom: solid 2px white;
+    }
+
+    .formForm {
+        padding: 36px 53px 0px 53px;
+    }
+
+    .questionsForm-inner {
+        padding: 77px 0px;
+    }
+
+    .transportingFreight-inner p {
+        line-height: 20px;
+    }
+
+    .paroplav img,
+    .potyah img {
+        height: 28px;
+    }
+
+    .firstTrade,
+    .secondTrade,
+    .thirdTrade {
+        padding-bottom: 35px;
+    }
+
+    .ntk-list.hidden {
+        margin-top: 170px;
+    }
+
+    .ntk-textH1 {
+        margin-top: 100px;
+    }
+
+    footer {
+        padding-bottom: 650px;
+    }
+
+    .pshen {
+        background-position: 100% 55%;
+    }
+
+    .burgerMenu {
+        padding-top: 15%;
+    }
+
+    .moveTrainImg,
+    .moveTrainImg-ua {
+        bottom: 17%;
+    }
+
+    .submitForm {
+        font-family: Sahitya !important;
+        font-size: 15px !important;
+        font-weight: 700 !important;
+        line-height: 22.4px !important;
+        text-align: center !important;
+    }
+
+    .footerText {
+        padding-top: 0;
+    }
+
+    .foot11 p {
+        color: black !important;
+    }
+
+    .foot11 {
+        width: 50%;
+    }
+
+    .footerText {
+        align-items: center;
+    }
+
+    #heading3,
+    #heading2 {
+        display: none !important;
+    }
+
+    #heading23,
+    #heading22 {
+        display: flex !important;
+    }
+
+    .hidP {
+        padding: 15px;
+    }
+
+    .foot2 p {
+        padding-top: 20px;
+    }
+
+    .stickerSpan,
+    .stickerSpan3 {
+        padding: 15px;
+        line-height: 20.5px;
+    }
+
+    .stickerNum,
+    .stickerNum3 {
+        line-height: normal;
+    }
+
+    .main-img img {
+        width: 89%;
+    }
+}
+
+@media (max-width: 768px) {
+    .formForm {
+        padding: 10px 15px;
+    }
+
+    .parentGrid img {
+        width: 140px;
+    }
+
+    input[type="text"], input[type="tel"], input[type='email'] {
+        width: 100%;
+    }
+
+}
