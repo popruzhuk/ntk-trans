@@ -1,0 +1,1 @@
+NTK Trans is a project developed for Vilors Studio, where I was responsible for the frontend part. The website was built using modern web technologies, with a special focus on GSAP animations to create smooth and engaging transitions. This project highlights my skills in implementing dynamic visual effects and delivering an interactive, modern user experience.
